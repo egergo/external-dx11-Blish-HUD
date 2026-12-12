@@ -1,4 +1,37 @@
-﻿# Blish HUD
+# Blish HUD — external-dx11 (Linux) fork
+
+This is a fork of [Blish HUD](https://github.com/blish-hud/Blish-HUD) that renders
+inside Guild Wars 2 through a DX11 hook, so it works on Linux / Steam Deck under
+Wine/Proton, where the stock transparent-window overlay does not. It is used
+together with the loader in
+[blish-external-dx11-overlay](https://github.com/egergo/blish-external-dx11-overlay);
+see that repo's user guide for installation.
+
+**Credit:** the Linux/DX11 rendering work in this fork — the shared-texture
+rendering path, Wine unimplemented-function stubs, resolution handling, and the
+loader it pairs with — was created by
+[**SorryQuick**](https://github.com/SorryQuick), the author of
+[external-dx11-overlay](https://github.com/SorryQuick/external-dx11-overlay) and
+the original [Blish-HUD fork](https://github.com/SorryQuick/Blish-HUD) this repo
+is based on. This fork exists to keep SorryQuick's work current with upstream
+Blish HUD development. Thank you, SorryQuick!
+
+## Branches
+
+- `sorry` — tracks [SorryQuick's Blish-HUD fork](https://github.com/SorryQuick/Blish-HUD) (`dev`).
+- `blish` — tracks [upstream Blish HUD](https://github.com/blish-hud/Blish-HUD) (`dev`).
+- `main` — the integration branch: upstream Blish development merged together
+  with SorryQuick's additions. This is the branch to build and use.
+
+## Releases
+
+Releases follow upstream Blish HUD releases. When upstream tags a release
+(e.g. `v1.3.2`), `main` is updated to it and tagged here as `v1.3.2-sorry`,
+which builds and publishes a release artifact (`Blish.HUD.<version>.zip`)
+ready to drop into the loader's `LOADER_public` folder.
+
+---
+
 [![Discord](https://img.shields.io/discord/531175899588984842.svg?logo=discord&logoColor=%237289DA)](https://discord.gg/FYKN3qh)
 
 **Visit our site:** https://blishhud.com
